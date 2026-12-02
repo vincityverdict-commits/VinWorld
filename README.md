@@ -1,3 +1,6 @@
+DM vincityverdict on Discord for suggestions/feedback
+I just started coding 2 months ago :)
+
 # HUMANITYOS 1.0
 
 
